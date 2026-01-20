@@ -14,7 +14,7 @@ public class VariablePractice {
 		System.out.println(e);
 	}
 	
-	public static void main(String[] args) {
+	public static void main(String[] args) { // object of array
 		String obj = new String("sarower"); // stored in a heap only when in class, mutable, values subject to change
 		System.out.println(obj); // Final pool = immutable
 		obj.concat("Ahmmed"); // to concate is to test for mutability
